@@ -36,9 +36,9 @@
 		"PartyMember6"										"255 133 255 255"
 
 		"White"												"250 250 250 255"
-		"Red"												"93 121 174 255"
-		"RedSolid"											"93 121 174 255"
-		"Blue"												"204 186 124 255"
+		"Red"												""160 160 160 255""
+		"RedSolid"											""160 160 160 255""
+		"Blue"												"160 160 160 255"
 		"OrangeSolid"										"255 160 100 255"
 		"Yellow"											"225 220 220 255"
 		"TransparentYellow"									"225 220 220 255"
@@ -50,12 +50,12 @@
 		"TransparentLightBlack"								"0 0 0 100"
 		"FooterBGBlack"										"32 31 30 255"
 
-		"HUDBlueTeam"										"204 186 124 255"
-		"HUDRedTeam"										"93 121 174 255"
+		"HUDBlueTeam"										""160 160 160 255""
+		"HUDRedTeam"										""160 160 160 255""
 		"HUDSpectator"										"130 125 125 255"
-		"HUDBlueTeamSolid"									"204 186 124 255"
-		"HUDRedTeamSolid"									"93 121 174 255"
-		"HUDDeathWarning"									"93 121 174 255"
+		"HUDBlueTeamSolid"									""160 160 160 255""
+		"HUDRedTeamSolid"									""160 160 160 255""
+		"HUDDeathWarning"									""160 160 160 255""
 		"HudWhite"											"225 220 220 255"
 		"HudOffWhite"										"225 220 220 255"
 		"HudBlack"											"21 20 19 255"
@@ -101,8 +101,8 @@
 
 		"BuildMenuActive"									"225 220 220 255"
 
-		"DisguiseMenuIconRed"								"93 121 174 255"
-		"DisguiseMenuIconBlue"								"204 186 124 255"
+		"DisguiseMenuIconRed"								""160 160 160 255""
+		"DisguiseMenuIconBlue"								""160 160 160 255""
 
 		"HTMLBackground"									"45 44 43 255"
 

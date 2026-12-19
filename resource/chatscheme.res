@@ -2,8 +2,8 @@
 {
 	"Colors"
 	{
-		"customred"											"93 121 174 255"
-		"customblue"										"204 186 124 255"
+		"customred"											"160 160 160 255"
+		"customblue"										"160 160 160 255"
 		"White"												"225 220 220 255"
 		"OffWhite"											"225 220 220 255"
 		"DullWhite"											"0 0 0 255"
