@@ -1,0 +1,52 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/speedarrow"
+	"$translucent" 1
+	"$vertexcolor" 1
+	"$no_fullbright" 1
+	"$ignorez" 1
+	"$alpha" "1"
+
+	"$speed" "0"
+	"$frame" "0"
+	"$thresh1" "1"
+	"$thresh2" "321"
+	"$zero" "0"
+	"$one" "1"
+	"$step1" "0"
+	"$step2" "0"
+
+	"Proxies"
+	{
+		"PlayerSpeed"
+		{
+			"scale" "1"
+			"resultVar" "$speed"
+		}
+
+		"LessOrEqual"
+		{
+			"srcVar1" "$speed"
+			"srcVar2" "$thresh1"
+			"lessEqualVar" "$zero"
+			"greaterVar" "$one"
+			"resultVar" "$step1"
+		}
+
+		"LessOrEqual"
+		{
+			"srcVar1" "$speed"
+			"srcVar2" "$thresh2"
+			"lessEqualVar" "$zero"
+			"greaterVar" "$one"
+			"resultVar" "$step2"
+		}
+
+		"Add"
+		{
+			"srcVar1" "$step1"
+			"srcVar2" "$step2"
+			"resultVar" "$frame"
+		}
+	}
+}
